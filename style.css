@@ -1,0 +1,179 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+user-select:none ;
+}
+
+body{
+    width:100vw;
+    height: 100vh;
+    background-color:gray;
+    display: grid;
+    place-items:center;
+}
+
+.container{
+    width: 800px;
+    height: 600px;
+    background-color: white;
+    box-shadow: rgba(0,0,0,0.15) 1.95px 1.95px 2.6px;
+    display: flex;
+}
+
+.ledger{
+    background-color: #2f3542;
+    padding:20px;
+    flex: 1;
+    color:white;
+}
+.ledger h2{
+text-transform: uppercase;
+color: rgb(230, 203, 69);
+}
+
+.ledger h4,
+.ledger h2,
+.ledger h1{
+    font-weight: 400;
+    margin: 5px;
+    padding:5px ;
+}
+.inc-exp p{
+    padding: 5px;
+}
+
+.inc-exp{
+    display: flex;
+     gap: 10px; 
+     padding: 5px;
+     
+}
+.inc-exp div{
+    text-align: center;  
+    text-transform: uppercase; 
+    padding: 20px;
+    flex: 1;
+    border-radius: 5px;
+}
+
+.inc-exp div p{
+      font-size: 22px;   
+}
+.inc-exp div.inc{
+    border: 3px solid green;
+    color: green;
+}
+.inc-exp div.exp{
+    border: 3px solid red;
+     color: red;
+}
+
+.form{
+    padding:5px;
+    margin-top: 20px;
+}
+.form-control
+    {
+  margin-top: 10px;
+}
+
+label{
+    display: inline-block;
+    margin: 10px 0;
+    font-weight: 400px;
+    font-size: 18px
+}
+
+input[type="text"],
+input[type="number"]{
+    border: 1px solid white;
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    outline: none;
+    border-radius:2px ;
+}
+
+.btn{
+    background-color: rgb(16, 153, 199);
+    color:white;
+    width: 100%;
+    margin-top: 25px;
+    padding: 10px;
+    font-size: 16px;
+    border: 0;
+    font-weight: 400px;
+    border-radius: 5px;
+}
+
+.Transaction{
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+
+.Transaction h3{
+text-transform: uppercase;
+padding-bottom: 10px;
+border-bottom: 1px solid #f1f1f1;
+margin-bottom:5px;
+}
+
+.trans{
+    list-style : none;
+}
+.trans li{
+    background-color: white;
+    color:rgb(50, 48, 48);
+    box-shadow:rgba(0,0,0,0.02) 0px 1px 3px 0px, rgba(27,31,35,0.15) 0px 0px 0px 1px;
+    padding: 10px;
+    margin: 10px 0;
+     cursor: pointer;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.trans li.inc{
+    border-left: 9px solid #1dd1a1;
+}
+.trans li.exp{
+    border-left: 9px solid#ee5253;
+}
+
+.btn-del{
+    position:absolute;
+    top: -10px;
+    right: -10px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-weight: 500;
+    color: white;
+    background-color: red;
+    border: none;
+    font-size: 18px;
+    line-height:2px;
+    cursor: pointer;
+    opacity: 0 ;
+}
+
+.trans li:hover .btn-del{
+    opacity: 1;
+}
+
+::-webkit-scrollbar{
+    width: 5px;
+}
+::-webkit-scrollbar-track{
+    background-color:#f1f1f1;
+}
+::-webkit-scrollbar-thumb{
+    background-color:rgb(16, 153, 199);
+    border-radius: 8px;
+    }
